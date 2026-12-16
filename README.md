@@ -30,15 +30,15 @@ https://github.com/user-attachments/assets/f3e01c27-58ad-44b0-9a5c-3fdda4691857
 
 | What | Number |
 |---|---|
-| Tests | 5,925 |
+| Tests | 6,025 |
 | On-device speech round trip (self-test) | 0.7 s |
 | Telemetry | 0 |
 | Doctor checks | 68 |
 | Academy lessons | 109 |
 | Glossary terms | 2,549 |
-| Build days / commits / Claude Code runs | 37 / 931 / 77 |
+| Build days / commits / Claude Code runs | 75 / 941 / 78 |
 
-Built in 37 days · 931 commits · 77 Claude Code runs (2026-10-01 to 2026-11-06).
+Built in 75 days · 941 commits · 78 Claude Code runs (2026-10-01 to 2026-12-14).
 
 ## At a glance
 
@@ -135,6 +135,15 @@ Sample data, the same day the site walks through.
 - Laptop control: Apps, links, music, volume
 - Email: Reads and drafts. Sends only after a yes
 - Quiet and focus: Respects Do Not Disturb, laptop or phone
+
+**Also built**
+- Day planner: A time-block day, changed through a card you Apply or Undo
+- Live re-plan: "Out until 5" re-lays the rest of the day
+- Goals: A goal becomes a dated plan. Nothing runs until you approve
+- Your rules: "Always…" and "never…" are saved and applied. Hard limits still win
+- Area pause: Pause Jobs or Trading. Its background work, nudges and habits stop, streaks intact
+- Next-session note: Load changes, make-up sets and overdone muscles, computed in code
+- Edge tests: A coin-flip test and a risk-of-ruin that keeps losing streaks together
 
 ## How it's built
 
